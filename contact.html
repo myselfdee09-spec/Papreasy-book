@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Papreasy Book</title>
+  <meta name="description" content="Contact Papreasy Book by email or YouTube.">
+  <link rel="icon" type="image/png" href="logo-mark.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <a class="logo" href="index.html"><img src="logo-mark.png" width="160" height="142" alt="">Papreasy Book</a>
+      <button id="menu-btn" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+      <nav id="menu"><a href="index.html">Home</a><a href="book.html">Book</a><a href="about.html">About</a><a href="contact.html" class="active" aria-current="page">Contact</a></nav>
+    </div>
+  </header>
+  <main>
+    <section class="wrap narrow">
+      <h1>Contact Us</h1>
+      <p>Email: <a href="mailto:myself.dee09@gmail.com">myself.dee09@gmail.com</a></p>
+      <p>YouTube: <a href="https://youtube.com/@papreasybook" target="_blank" rel="noopener">@papreasybook</a></p>
+      <form id="contact-form" data-email="myself.dee09@gmail.com">
+        <label for="name">Your Name</label>
+        <input id="name" name="name" required>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+        <button class="btn" type="submit">Send Email</button>
+        <p class="note">This opens your email app with the message filled in.</p>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <img class="footer-logo" src="logo-light.png" width="420" height="300" alt="Papreasy Book logo">
+      <p>Understand More, Learn Better.</p>
+      <p>&copy; <span id="year">2026</span> Papreasy Book</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
